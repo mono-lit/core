@@ -1,5 +1,5 @@
 import { c as resolveMonoConfig } from "./create-config-DdL3Fh6T.js";
-import { t as getMonoConfig } from "./config-node-UzJrXg0Z.js";
+import { t as getMonoConfig } from "./config-node-Dn0K54kd.js";
 import { s as monoAlias } from "./mono-alias-BU2B0tYL.js";
 import { n as generateSeed, s as parseMockSchema } from "./generate-CJ7MtcDd.js";
 import { writeFileSync } from "node:fs";

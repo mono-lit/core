@@ -1,7 +1,7 @@
 import { c as pathAppRoots, t as appRootDirs } from "./app-roots-LpDrHF_J.js";
 import { c as resolveMonoConfig, l as srcDirForType, o as resolveExtendsAppNames, s as resolveExtendsEcosystems } from "./create-config-DdL3Fh6T.js";
 import { r as monoEcosystem } from "./merge-file-DahuGcvr.js";
-import { t as getMonoConfig } from "./config-node-UzJrXg0Z.js";
+import { t as getMonoConfig } from "./config-node-Dn0K54kd.js";
 import { d as resolveFederatedRoots, n as extractConfig, o as formatMissingApps, s as monoAlias, t as assertAppSources, u as monoStubAliases } from "./mono-alias-BU2B0tYL.js";
 import { a as defaultMonoExpose, c as createMonoLithHooks, d as parsePageMetaFromFile, f as remoteGate, i as monoRouterLinkToNuxtLink, l as monoLith, n as monoNuxtLinkToRouterLink, o as sanitizeForExpose, r as monoRouterLink, s as MONO_APPS_VIRTUAL_ID, t as monoNuxtLink, u as parsePageMeta } from "./mono-link-URGX8xsT.js";
 import { existsSync } from "node:fs";

@@ -5,6 +5,13 @@ import { TSConfig } from "pkg-types";
 //#region src/composables/config-node.d.ts
 export interface LoadMonoConfigOptions extends Partial<LoadConfigOptions<MonoConfig>> {
   cwd?: string;
+  /**
+   * Swap runtime-only imports of `mono.config.ts` for inert stubs while loading it
+   * in Node (default `true`). See `RUNTIME_STUBS`. Set `false` only if a Node-side
+   * caller really needs the real classes out of the config. A caller's own
+   * `jitiOptions.alias` entry for the same specifier still wins.
+   */
+  stubRuntimeDeps?: boolean;
 }
 export declare function loadMonoConfig(options?: LoadMonoConfigOptions): Promise<{
   config: MonoConfig;
